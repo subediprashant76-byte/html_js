@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Connecting js to html</h2>
+    <p id="text">This text will change</p>
+    
+    <p>Let's display time on our screen</p>
+    <p id="time">Here</p>
+    <button id="btn">+</button>
+    <p id="count">0</p>
+    <input
+      type="button"
+      value="hide text"
+      onclick="document.getElementById('text').style.visibility = 'hidden'"
+    />
+    <input
+      type="button"
+      value="show text"
+      onclick="document.getElementById('text').style.visibility = 'visible'"
+    />
+    
+  </body>
+<script src="node.js"></script>
+</html>
+
+
+<!--html events:
+onCLick
+dblClick
+onmouseover
+mousemove
+mouseup/mousedown
+keydown
+keyup
+keypress !-->

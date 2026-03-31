@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      img {
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <img src="unlit.png" id="unlitImg" />
+    <img src="lit.png" id="litImg" style="display: none" />
+  </body>
+  <script>
+    const unlitImg = document.getElementById("unlitImg");
+    const litImg = document.getElementById("litImg");
+
+    unlitImg.addEventListener("click", () => {
+      unlitImg.style.display = "none";
+      litImg.style.display = "block";
+    });
+
+      litImg.addEventListener("click", () => {
+      litImg.style.display = "none";
+      unlitImg.style.display = "block";
+    });
+  </script>
+</html> 
+
